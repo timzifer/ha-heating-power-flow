@@ -265,4 +265,4 @@ Eine Home Assistant Custom Integration zur Berechnung der thermischen Leistung (
 
 ## License
 
-MIT
+[MIT](LICENSE)
